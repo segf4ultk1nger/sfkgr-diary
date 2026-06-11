@@ -1,0 +1,9 @@
+*.exe
+*.nim
+*.cs
+*.go
+*.js
+*.ts
+*.so
+*.dylib
+*.rs
